@@ -8,6 +8,9 @@ project:
 website:
   
   title: "F. Bockting"
+  site-url: https://florence-bockting.quarto.pub/f-bockting/
+  open-graph: true
+  twitter-card: true
   navbar:
     background: primary
     pinned: true
@@ -23,6 +26,8 @@ website:
         file: engagement.qmd
       - text: "Research"
         file: research.qmd
+      - text: "Blog"
+        file: blog/index.qmd
 
     tools:
       - icon: envelope-fill

@@ -1,0 +1,5 @@
+body-classes: blog-post
+format:
+  html:
+    grid:
+      body-width: 900px
