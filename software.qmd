@@ -7,7 +7,7 @@ format:
 
 ## Open Source Software
 
-Open-source software is central to how I work, as a maintainer of Python packages in Bayesian methodology and climate data pipelines, and as a contributor to established R packages in the Stan ecosystem. For the tooling behind this work, see the [Stack](stack.qmd) page.
+Open-source software is central to how I work, as a maintainer of Python packages in Bayesian methodology and climate data pipelines, and as a contributor to established R packages in the Stan ecosystem. For the tooling behind this work, see the [Tools](stack.qmd) page.
 
 ```{=html}
 <div class="oss-section">
@@ -38,7 +38,7 @@ Open-source software is central to how I work, as a maintainer of Python package
         <a class="pkg-name" href="https://github.com/climate-resource/gradient-aware-harmonisation" target="_blank" rel="noopener">gradient-aware-harmonisation</a>
         <span class="badge badge-py">Python</span>
       </div>
-      <p class="pkg-desc">Python package for harmonizing two time series using zero- and first-order gradient information.</p>
+      <p class="pkg-desc">Python package for harmonising two time series using zero- and first-order gradient information.</p>
       <div class="pkg-tags">
         <span class="badge badge-climate">Climate Science</span>
         <span class="badge badge-ts">Time Series</span>
@@ -75,6 +75,7 @@ Open-source software is central to how I work, as a maintainer of Python package
   </div>
 
   <div class="oss-group-label contributor-label">Contributor</div>
+  <p class="oss-group-note">My contributions include new features, refactoring, tests, documentation, reverse-dependency checks, and migration guides.</p>
 
   <div class="pkg-grid">
 
@@ -107,7 +108,7 @@ Open-source software is central to how I work, as a maintainer of Python package
         <a class="pkg-name" href="https://mc-stan.org/posterior/" target="_blank" rel="noopener">posterior</a>
         <span class="badge badge-r">R</span>
       </div>
-      <p class="pkg-desc">Tools for manipulating and summarizing posterior and prior distributions.</p>
+      <p class="pkg-desc">Tools for manipulating and summarising posterior and prior distributions.</p>
       <div class="pkg-tags">
         <span class="badge badge-stats">Statistics</span>
         <span class="badge badge-bayes">Bayesian</span>
@@ -143,7 +144,7 @@ Open-source software is central to how I work, as a maintainer of Python package
         <a class="pkg-name" href="https://github.com/climate-resource/CMIP7-GHG-Concentration-Manuscripts" target="_blank" rel="noopener">CMIP7-GHG-Concentration-Manuscripts</a>
         <span class="badge badge-py">Python</span>
       </div>
-      <p class="pkg-desc">Reproducible manuscript workflow. JupyText notebooks compiled to publication-ready LaTeX PDFs.</p>
+      <p class="pkg-desc">Reproducible manuscript workflow: Jupytext notebooks compiled to publication-ready LaTeX PDFs.</p>
       <div class="pkg-tags">
         <span class="badge badge-climate">Climate Science</span>
         <span class="badge badge-ts">Tooling</span>

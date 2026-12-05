@@ -5,9 +5,9 @@ format:
     page-layout: full
 ---
 
-## Stack
+## Tools
 
-I build maintainable Python and R software and reproducible research artifacts, from tested packages and CI workflows to published documentation. My goal is to build FAIR (findable, accessible, interoperable, reusable) software which can be reused by the community. See [Software](software.qmd) for more information about my work on open-source software and [Home](index.qmd) for getting some impression of my background.
+I build maintainable Python and R software and reproducible research artifacts, from tested packages and CI workflows to published documentation. My goal is FAIR (findable, accessible, interoperable, reusable) software that others can reuse. My open-source work is on the [Software](software.qmd) page, and my background is on the [Home](index.qmd) page.
 
 ```{=html}
 <div class="oss-section">

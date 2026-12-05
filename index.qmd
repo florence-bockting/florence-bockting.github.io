@@ -1,35 +1,27 @@
 ---
 from: markdown+emoji
+pagetitle: "Florence Bockting"
 ---
 
-## About
-::: {.columns}
-
-::: {.column width="35%"}
-
 ```{=html}
-<div class="about-sidebar">
-  <img class="about-photo" src="graphics/profile.jpg" alt="Florence Bockting">
-  <a class="tool-chip about-cv-chip" href="files/florence-bockting-cv-website.pdf" target="_blank" rel="noopener">Download CV</a>
-  <p class="about-summary-links">
-    <a href="software.qmd">Software</a> ·
-    <a href="stack.qmd">Stack</a> ·
-    <a href="research.qmd">Research</a>
-  </p>
+<div class="hero">
+  <div class="hero-head">
+    <p class="hero-name" role="heading" aria-level="1">Florence Bockting</p>
+    <p class="hero-role">Research Software Engineer &amp; Bayesian Data Scientist</p>
+  </div>
+  <div class="hero-body">
+  <img class="hero-photo" src="graphics/profile.jpg" alt="Florence Bockting">
+  <div class="hero-text">
+    <p>I build statistical software and data pipelines that are reproducible, transparent, and tested. My focus is Bayesian modelling, in particular how to bring expert knowledge into models.</p>
+    <p>I am a postdoc and research software engineer in the <a href="https://users.aalto.fi/~ave/group.html">Bayesian Workflow Group</a> at Aalto University, Finland, where I implement Bayesian methods in open-source software of the <a href="https://mc-stan.org">Stan ecosystem</a>. Before that, I built greenhouse-gas data pipelines at <a href="https://www.climate-resource.com">Climate Resource GmbH</a> and completed a doctorate in <a href="https://paulbuerkner.com/people/">computational statistics</a> at TU Dortmund University.</p>
+    <div class="hero-cta">
+      <a class="tool-chip about-cta-primary" href="files/florence-bockting-cv-website.pdf" target="_blank" rel="noopener">Download CV</a>
+      <a class="tool-chip" href="mailto:florence.bockting@tu-dortmund.de">Get in touch</a>
+    </div>
+  </div>
+  </div>
 </div>
 ```
-
-:::
-
-::: {.column width="65%"}
-
-I am a postdoc and research software engineer in the [Bayesian Workflow Group](https://users.aalto.fi/~ave/group.html) at Aalto University, Finland, where I implement new developments in Bayesian statistics in open-source software, primarily within the [Stan ecosystem](https://mc-stan.org). My work spans method development, end-to-end data and modelling workflows, and the development of open, well-tested research software in Python and R.
-
-Previously, I built greenhouse-gas concentration data pipelines at [Climate Resource GmbH](https://www.climate-resource.com) and completed a doctorate in [computational statistics](https://paulbuerkner.com/people/) at TU Dortmund University on simulation-based expert prior elicitation ([elicito](https://pypi.org/project/elicito/)).
-
-:::
-
-:::
 
 ```{=html}
 <div class="about-meta-band">
@@ -38,6 +30,7 @@ Previously, I built greenhouse-gas concentration data pipelines at [Climate Reso
     <span class="about-section-label">Contact</span>
     <div class="about-chips about-chips-inline">
       <a class="tool-chip" href="mailto:florence.bockting@tu-dortmund.de">Email</a>
+      <a class="tool-chip" href="https://linkedin.com/in/florence-b-3a4037321" target="_blank" rel="noopener">LinkedIn</a>
       <a class="tool-chip" href="https://github.com/florence-bockting" target="_blank" rel="noopener">GitHub</a>
       <a class="tool-chip" href="https://bsky.app/profile/florencebockting.bsky.social" target="_blank" rel="noopener">Bluesky</a>
     </div>
@@ -48,35 +41,79 @@ Previously, I built greenhouse-gas concentration data pipelines at [Climate Reso
     <div class="about-chips about-chips-wrap">
       <span class="tool-chip">Python</span>
       <span class="tool-chip">R</span>
+      <span class="tool-chip">Stan</span>
       <span class="tool-chip">Bayesian statistics</span>
-      <span class="tool-chip">Machine Learning</span>
       <span class="tool-chip">Research software engineering</span>
       <span class="tool-chip">Data pipelines</span>
-      <span class="tool-chip">Reproducible science</span>
+      <span class="tool-chip">Machine learning</span>
     </div>
   </div>
 
   <div class="about-meta-row">
     <span class="about-section-label">Interests</span>
     <div class="about-interests about-chips-inline">
-      <span class="badge badge-ts">Open Source</span>
       <span class="badge badge-bayes">Bayesian methods</span>
-      <span class="badge badge-stats">Data science</span>
-      <span class="badge badge-data">Machine Learning</span>
-      <span class="badge badge-climate">Software security</span>
-      <span class="badge badge-plotting">Climate science</span>
-      <span class="badge badge-plotting">Cognitive &amp; social science</span>
+      <span class="badge badge-bayes">Open source</span>
+      <span class="badge badge-bayes">Human decision-making</span>
     </div>
   </div>
 
 </div>
 ```
 
+## Selected work
+
+```{=html}
+<div class="pkg-grid pkg-grid-3">
+
+  <div class="pkg-card">
+    <div class="pkg-top">
+      <a class="pkg-name" href="https://github.com/florence-bockting/elicito" target="_blank" rel="noopener">elicito</a>
+      <span class="badge badge-py">Python</span>
+    </div>
+    <p class="pkg-desc">Turns an expert's answers about expected outcomes into prior distributions for Bayesian models. I developed the method in my PhD and released it as an open-source package on PyPI and conda-forge.</p>
+    <div class="pkg-links">
+      <a class="pkg-action-link" href="https://link.springer.com/article/10.1007/s11222-025-10665-z" target="_blank" rel="noopener">Paper</a>
+      <a class="pkg-action-link" href="https://pypi.org/project/elicito/" target="_blank" rel="noopener">PyPI</a>
+      <a class="pkg-action-link" href="https://elicito.readthedocs.io/" target="_blank" rel="noopener">Docs</a>
+    </div>
+  </div>
+
+  <div class="pkg-card">
+    <div class="pkg-top">
+      <a class="pkg-name" href="https://github.com/climate-resource/GHG-forcing-for-CMIP" target="_blank" rel="noopener">Greenhouse-gas data pipeline</a>
+      <span class="badge badge-py">Python</span>
+    </div>
+    <p class="pkg-desc">ESA-funded pipeline that combines ground-based and satellite observations into a standardised greenhouse-gas data product for climate modelling groups (CMIP). Built at Climate Resource GmbH.</p>
+    <div class="pkg-links">
+      <a class="pkg-action-link" href="https://github.com/climate-resource/GHG-forcing-for-CMIP" target="_blank" rel="noopener">Code</a>
+    </div>
+  </div>
+
+  <div class="pkg-card">
+    <div class="pkg-top">
+      <a class="pkg-name" href="https://mc-stan.org" target="_blank" rel="noopener">Stan ecosystem</a>
+      <span class="badge badge-r">R</span>
+    </div>
+    <p class="pkg-desc">I implement Bayesian methods in the R packages loo, brms, bayesplot, and posterior: new features, tests, documentation, deprecations, and migration guides.</p>
+    <div class="pkg-links">
+      <a class="pkg-action-link" href="software.qmd">All software</a>
+      <a class="pkg-action-link" href="https://florence-bockting.github.io/stancon-contributing/" target="_blank" rel="noopener">Contributing guide</a>
+    </div>
+  </div>
+
+</div>
+```
+
+## Now
+
+- Postdoc and research software engineer at Aalto University in Espoo, Finland.
+- Latest blog post: [Experiences from a hybrid hackathon](blog/posts/2026-11-29-rse-hackathon/index.qmd).
+- Open to roles in research software engineering, data science, and applied statistics in Europe, and to consulting projects on Bayesian modelling and expert elicitation.
+
 ## Background
 
-My path into research software engineering began in applied psychology. During my bachelor's in [Business Psychology](https://www.hs-harz.de/en/study/faculty-of-business-studies/business-psychology-bsc) I focused on consumer and market research, with first practical experience at [Ipsos GmbH](https://www.ipsos.com/en) and [Produkt+Markt GmbH](https://www.produktundmarkt.de/en/). To deepen my computational and statistical skills, I followed up with a master's in [Cognitive Science](https://www.uni-osnabrueck.de/en/prospective-students/studiengaenge-a-z/cognitive-science-master-of-science/) with a focus on machine learning, formal modelling, Bayesian methods, and their implementation in R and Python.
-
-In academia, I worked at Philipps-University Marburg, the SimTech Cluster of Excellence at the University of Stuttgart, and TU Dortmund University, where I completed my doctorate in computational statistics on expert prior elicitation and developed the open-source Python package [elicito](https://pypi.org/project/elicito/). In the final year of my PhD, I also joined [Climate Resource](https://www.climate-resource.com/) as a research scientist and software engineer, developing data pipelines for Earth system modelling groups. I am now at Aalto University, working at the intersection of Bayesian methods, research software engineering, and reproducible science.
+I started in business psychology and market research, with first practical experience at [Ipsos GmbH](https://www.ipsos.com/en) and [Produkt+Markt GmbH](https://www.produktundmarkt.de/en/). To deepen my computational and statistical skills, I did a master's in [Cognitive Science](https://www.uni-osnabrueck.de/en/prospective-students/studiengaenge-a-z/cognitive-science-master-of-science/) with a focus on machine learning, formal modelling, and Bayesian methods. I then worked as a research scientist at Philipps-University Marburg, the SimTech Cluster of Excellence at the University of Stuttgart, and TU Dortmund University, where I completed my doctorate on expert prior elicitation. In the final year of my PhD, I joined Climate Resource as a research scientist and software engineer. More details are in my [CV](files/florence-bockting-cv-website.pdf).
 
 ## Experience
 
@@ -87,7 +124,7 @@ In academia, I worked at Philipps-University Marburg, the SimTech Cluster of Exc
     <div class="cv-entry-marker"><i class="bi bi-briefcase" role="img" aria-hidden="true"></i></div>
     <div class="cv-entry-content">
       <div class="cv-entry-date">2026 – present</div>
-      <div class="cv-entry-title">PostDoc / Research Software Engineer</div>
+      <div class="cv-entry-title">Postdoc / Research Software Engineer</div>
       <div class="cv-entry-org"><em><a href="https://users.aalto.fi/~ave/group.html">Bayesian Workflow Group</a></em>, Computer Science Department</div>
       <div class="cv-entry-location">Aalto University, Espoo, Finland</div>
     </div>
@@ -121,54 +158,6 @@ In academia, I worked at Philipps-University Marburg, the SimTech Cluster of Exc
       <div class="cv-entry-title">Research Scientist</div>
       <div class="cv-entry-org"><em><a href="https://www.uni-marburg.de/de/fb04/team-heck" target="_blank" rel="noopener">Methods &amp; Statistics</a></em>, Psychology Department</div>
       <div class="cv-entry-location">Philipps-University Marburg, Marburg, Germany</div>
-    </div>
-  </div>
-
-</div>
-```
-
-## Education
-
-```{=html}
-<div class="cv-timeline">
-
-  <div class="cv-entry">
-    <div class="cv-entry-marker"><i class="bi bi-mortarboard" role="img" aria-hidden="true"></i></div>
-    <div class="cv-entry-content">
-      <div class="cv-entry-date">2026</div>
-      <div class="cv-entry-title">Doctorate in Computational Statistics</div>
-      <div class="cv-entry-org"><em>Simulation-based expert prior elicitation: Method and software development</em></div>
-      <div class="cv-entry-location">TU Dortmund University, Dortmund, Germany</div>
-    </div>
-  </div>
-
-  <div class="cv-entry">
-    <div class="cv-entry-marker"><i class="bi bi-mortarboard" role="img" aria-hidden="true"></i></div>
-    <div class="cv-entry-content">
-      <div class="cv-entry-date">2020</div>
-      <div class="cv-entry-title">M.Sc. in Cognitive Science</div>
-      <div class="cv-entry-org"><em>Majors: Cognitive modelling &amp; Artificial intelligence</em></div>
-      <div class="cv-entry-location">University of Osnabrück, Osnabrück, Germany</div>
-    </div>
-  </div>
-
-  <div class="cv-entry">
-    <div class="cv-entry-marker"><i class="bi bi-mortarboard" role="img" aria-hidden="true"></i></div>
-    <div class="cv-entry-content">
-      <div class="cv-entry-date">2018</div>
-      <div class="cv-entry-title">B.Sc. in Business Psychology</div>
-      <div class="cv-entry-org"><em>Majors: Market research &amp; Consumer behaviour</em></div>
-      <div class="cv-entry-location">University of Applied Sciences Harz, Wernigerode, Germany</div>
-    </div>
-  </div>
-
-  <div class="cv-entry">
-    <div class="cv-entry-marker"><i class="bi bi-patch-check" role="img" aria-hidden="true"></i></div>
-    <div class="cv-entry-content">
-      <div class="cv-entry-date">2014</div>
-      <div class="cv-entry-title">Marketing Communications Specialist</div>
-      <div class="cv-entry-org">Vocational training certified by IHK (Chamber of Industry &amp; Commerce)</div>
-      <div class="cv-entry-location">Dresden-Informatik GmbH, Dresden, Germany</div>
     </div>
   </div>
 

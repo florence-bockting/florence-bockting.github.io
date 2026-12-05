@@ -1,6 +1,6 @@
 ---
 title: "Blog"
-subtitle: "Notes on research software, open source and events."
+subtitle: "Notes on research software, open source, and events."
 listing:
   contents: posts
   sort: "date desc"

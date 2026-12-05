@@ -5,13 +5,13 @@ from: markdown+emoji
 My research spans Bayesian methodology, research software engineering, and applied data science across scientific domains. During my doctoral work I developed a simulation-based method for
 *expert prior elicitation*, translating domain knowledge into prior distributions for Bayesian
 models, and built [elicito](https://pypi.org/project/elicito/), an open-source Python package
-published on PyPI and conda-forge, with documentation, CI testing, and development environment in GitHub.
+published on PyPI and conda-forge, with documentation, CI testing, and a development environment on GitHub.
 
 Beyond pure method development, I have worked in different domains. In climate science I
 developed data pipelines to assimilate ground-based and satellite observations of greenhouse
-gas concentrations into data products for earth system modelling groups. In
+gas concentrations into data products for Earth system modelling groups. In
 social psychology I contributed to the full research cycle (experimental design, data
-collection, statistical analysis, and reproducible implementation) and developed mathematical and computational models to formalize verbal theories of truth judgments. 
+collection, statistical analysis, and reproducible implementation) and developed mathematical and computational models to formalise verbal theories of truth judgements. 
 
 ::: {.panel-tabset}
 ## Publications
@@ -56,15 +56,15 @@ collection, statistical analysis, and reproducible implementation) and developed
 
 ### Talks & Presentations
 
-{{< bi chat-text >}} **Bockting, F.** (2025). Contributed talk: Predictive prior elicitation — state of the art and current challenges. [Workshop on Bayesian Modelling](https://www.cec.lu.se/calendar/workshop-bayesian-modelling), Lund University.
+{{< bi chat-text >}} **Bockting, F.** (2025). Contributed talk: Predictive prior elicitation: state of the art and current challenges. [Workshop on Bayesian Modelling](https://www.cec.lu.se/calendar/workshop-bayesian-modelling), Lund University.
 <br>
 <a class="badge badge-slides" href="files/2025_lund_workshop.pdf" target="_blank" rel="noopener">Slides</a>
 
-{{< bi chat-text >}} **Bockting, F.**, Radev, S. T. & Bürkner, P. C. (2024). Contributed talk: Normalizing flows for simulation-based expert prior elicitation. [MathPsych](https://mathpsych.org/) — Society for Mathematical Psychology.
+{{< bi chat-text >}} **Bockting, F.**, Radev, S. T. & Bürkner, P. C. (2024). Contributed talk: Normalizing flows for simulation-based expert prior elicitation. [MathPsych](https://mathpsych.org/) (Society for Mathematical Psychology).
 <br>
 <a class="badge badge-slides" href="files/mathpsych_presentation.pdf" target="_blank" rel="noopener">Slides</a>
 
-{{< bi chat-text >}} **Bockting, F.**, Radev, S. T. & Bürkner, P. C. (2024). Contributed talk: Simulation-based prior knowledge elicitation for parametric Bayesian models. [ISBA](https://www.unive.it/web/en/2208/home) — International Society for Bayesian Statistics.
+{{< bi chat-text >}} **Bockting, F.**, Radev, S. T. & Bürkner, P. C. (2024). Contributed talk: Simulation-based prior knowledge elicitation for parametric Bayesian models. [ISBA](https://www.unive.it/web/en/2208/home) (International Society for Bayesian Analysis).
 <br>
 <a class="badge badge-slides" href="files/isba_presentation.pdf" target="_blank" rel="noopener">Slides</a>
 

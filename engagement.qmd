@@ -5,9 +5,9 @@ format:
     page-layout: full
 ---
 
-## Engagement
+## Community
 
-Beyond the development of open-source software, I contribute to teaching and lesson development, mentor students in open-source programmes, stay active in research software engineering, and work myself into new areas to improve my skill set.
+Beyond developing open-source software, I teach and develop lessons, mentor new contributors in open-source programmes, take part in the research software engineering community, and keep learning new areas, for example secure software development.
 
 ```{=html}
 <div class="oss-section">
@@ -23,7 +23,7 @@ Beyond the development of open-source software, I contribute to teaching and les
           <span class="badge badge-community">Carpentries</span>
         </div>
       </div>
-      <p class="pkg-desc">HPC Workflow Management with Snakemake: Carpentries Incubator lesson on building reproducible HPC pipelines with Snakemake; covering rules, cluster execution, and workflow patterns on shared compute systems.</p>
+      <p class="pkg-desc">HPC Workflow Management with Snakemake: Carpentries Incubator lesson on building reproducible HPC pipelines with Snakemake, covering rules, cluster execution, and workflow patterns on shared compute systems.</p>
       <div class="pkg-links">
         <a class="pkg-action-link" href="https://carpentries-incubator.github.io/hpc-workflows/" target="_blank" rel="noopener">Lesson</a>
       </div>
@@ -37,7 +37,7 @@ Beyond the development of open-source software, I contribute to teaching and les
           <span class="badge badge-community">Stan</span>
         </div>
       </div>
-      <p class="pkg-desc">StanCon 2026 tutorial on contributing to Stan's C++ and OCaml core, R interfaces, and development workflow; using good-first issues to guide participants toward their first merge.</p>
+      <p class="pkg-desc">StanCon 2026 tutorial on contributing to Stan's C++ and OCaml core, R interfaces, and development workflow, using good first issues to guide participants towards their first merge.</p>
       <p class="engagement-meta">StanCon 2026 · Uppsala · 17–21 August 2026</p>
       <div class="pkg-links">
         <a class="pkg-action-link" href="https://www.stancon2026.org/tutorials/" target="_blank" rel="noopener">Tutorial</a>
@@ -53,7 +53,7 @@ Beyond the development of open-source software, I contribute to teaching and les
           <span class="badge badge-community">Stan</span>
         </div>
       </div>
-      <p class="pkg-desc">Global programme that pairs contributors with open-source organizations for a paid, mentored summer of software development on real project codebases.</p>
+      <p class="pkg-desc">Mentor for a Stan project in Google Summer of Code, a programme that pairs new contributors with open-source organisations for a paid, mentored summer of software development.</p>
       <p class="engagement-meta">2026</p>
       <div class="pkg-links">
         <a class="pkg-action-link" href="https://summerofcode.withgoogle.com/programs/2026/projects/xjU1hvkm" target="_blank" rel="noopener">Project</a>
@@ -73,7 +73,7 @@ Beyond the development of open-source software, I contribute to teaching and les
           <span class="badge badge-community">HiRSE Seminar</span>
         </div>
       </div>
-      <p class="pkg-desc">Created a short video on AI-generated pull requests in open source as part of the HIRSE Summer of AI for RSE.</p>
+      <p class="pkg-desc">Created a short video on AI-generated pull requests in open source as part of the HiRSE Summer of AI for RSE.</p>
       <div class="pkg-links">
         <a class="pkg-action-link" href="https://youtu.be/Q2XyLKvJGLs?si=aULDVrisKhQZucKW" target="_blank" rel="noopener">Video</a>
       </div>
@@ -86,9 +86,9 @@ Beyond the development of open-source software, I contribute to teaching and les
           <span class="badge badge-community">Nordic RSE</span>
         </div>
       </div>
-      <p class="pkg-desc">Developed an analysis tool for reproducible country-specific RSE survey analyses. Support in analysing and writing a blog post about survey results with focus on Nordic RSE.</p>
+      <p class="pkg-desc">Developed an analysis tool for reproducible, country-specific analyses of the international RSE survey. Helped analyse the results and write a blog post about them, with a focus on the Nordic RSE community.</p>
       <div class="pkg-links">
-        <a class="pkg-action-link" href="https://nordic-rse.org/blog/rse-survey-analysis/" target="_blank" rel="noopener">Newsletter</a>
+        <a class="pkg-action-link" href="https://nordic-rse.org/blog/rse-survey-analysis/" target="_blank" rel="noopener">Blog post</a>
         <a class="pkg-action-link" href="https://github.com/nordic-rse/rse-survey-2026" target="_blank" rel="noopener">Tool</a>
       </div>
     </div>
@@ -119,7 +119,7 @@ Beyond the development of open-source software, I contribute to teaching and les
           <span class="badge badge-community">OpenSSF</span>
         </div>
       </div>
-      <p class="pkg-desc">Course on secure requirements, design, implementation, verification, and supply-chain practices—helping developers build software hardened against common attacks.</p>
+      <p class="pkg-desc">Course on secure requirements, design, implementation, verification, and supply-chain practices for building software that resists common attacks.</p>
       <p class="engagement-meta">Online · In progress</p>
       <div class="pkg-links">
         <a class="pkg-action-link" href="https://training.linuxfoundation.org/training/developing-secure-software-lfd121/" target="_blank" rel="noopener">Course</a>

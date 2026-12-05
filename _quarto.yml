@@ -7,7 +7,7 @@ project:
   
 website:
   
-  title: "F. Bockting"
+  title: "Florence Bockting"
   site-url: https://florence-bockting.quarto.pub/f-bockting/
   open-graph: true
   twitter-card: true
@@ -20,9 +20,9 @@ website:
         file: index.qmd
       - text: "Software"
         file: software.qmd
-      - text: "Stack"
+      - text: "Tools"
         file: stack.qmd
-      - text: "Engagement"
+      - text: "Community"
         file: engagement.qmd
       - text: "Research"
         file: research.qmd
@@ -40,7 +40,7 @@ website:
         href: https://linkedin.com/in/florence-b-3a4037321
 
   page-footer: 
-    left: ":copyright: 2026, Florence Bocking" 
+    left: "© 2026 Florence Bockting" 
     right: 
       - icon: envelope-fill
         href: mailto:florence.bockting@tu-dortmund.de
