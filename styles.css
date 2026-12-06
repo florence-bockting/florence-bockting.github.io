@@ -424,7 +424,8 @@ a.badge[target="_blank"]::after {
 
 .pkg-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  /* At most three cards per row; fewer on narrow screens */
+  grid-template-columns: repeat(auto-fill, minmax(max(260px, calc((100% - 20px) / 3)), 1fr));
   gap: 10px;
   margin-bottom: 1rem;
 }
@@ -2168,3 +2169,114 @@ a.tool-chip.about-cta-primary:hover {
     gap: 1.25rem;
   }
 }
+
+/* Phones: keep the top bar on one row. The icon links are already in the
+   homepage contact buttons and in the footer, so hide them in the bar. */
+@media (max-width: 991.98px) {
+  .navbar .quarto-navbar-tools {
+    display: none;
+  }
+}
+
+/* Software page: case studies (2 x 2 on wide screens, 1 column on phones) */
+.pkg-grid.case-grid {
+  grid-template-columns: repeat(auto-fill, minmax(420px, 1fr));
+  gap: 14px;
+  margin-bottom: 1.75rem;
+}
+
+.case-card .case-sub {
+  font-size: 0.8rem;
+  color: var(--card-muted);
+  margin: -0.2rem 0 0.6rem;
+}
+
+.case-card .pkg-desc {
+  margin-bottom: 0.55rem;
+}
+
+.case-label {
+  font-weight: 600;
+  color: var(--bs-heading-color, inherit);
+}
+
+.pkg-mine {
+  font-size: 0.85rem;
+  margin: 0.1rem 0 0.5rem;
+}
+@media (max-width: 575.98px) {
+  .pkg-grid.case-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Software page: highlights box above the contributor cards */
+.highlights-card {
+  border-left: 3px solid var(--accent-contributor);
+  margin-bottom: 0.9rem;
+}
+
+.highlights-card ul {
+  margin: 0.3rem 0 0;
+  padding-left: 1.1rem;
+  font-size: 0.92rem;
+}
+
+.highlights-card li {
+  margin-bottom: 0.3rem;
+}
+
+.pkg-mine code,
+.highlights-card code,
+.pkg-desc code {
+  font-size: 0.85em;
+}
+
+/* Community page: collapsible list of supervised theses */
+.thesis-list { font-size: 0.8rem; margin-top: 0.4rem; }
+.thesis-list summary { cursor: pointer; color: var(--bs-link-color, #325d88); }
+.thesis-list ul { padding-left: 1.1rem; margin-bottom: 0.4rem; }
+.thesis-list p { margin: 0.5rem 0 0.2rem; }
+
+/* ===== Software & skills: calmer layout (also used on Teaching & community) ===== */
+.sw-page { max-width: 1100px; }
+.sw-heading {
+  font-size: 1.15rem; font-weight: 600; color: var(--bs-body-color);
+  margin: 3rem 0 1.25rem; padding-bottom: 0.4rem;
+  border-bottom: 1px solid rgba(50, 93, 136, 0.25);
+}
+/* Case studies: the only cards on the page */
+.sw-cases { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
+@media (max-width: 767.98px) { .sw-cases { grid-template-columns: 1fr; } }
+.sw-case {
+  background: #fff; border: 1px solid rgba(0,0,0,0.07); border-radius: 12px;
+  padding: 1.4rem 1.5rem; display: flex; flex-direction: column;
+}
+.sw-case h4 { font-size: 1.15rem; font-weight: 600; margin: 0.15rem 0 0.6rem; }
+.sw-case h4 a { color: #325d88; text-decoration: none; }
+.sw-case h4 a:hover { text-decoration: underline; }
+.sw-case p { font-size: 0.92rem; line-height: 1.6; margin-bottom: 0.6rem; }
+.sw-meta { font-size: 0.75rem !important; color: #8a8580; letter-spacing: 0.02em; margin-bottom: 0 !important; }
+.sw-role { color: #555; }
+.sw-case details { font-size: 0.88rem; margin-bottom: 0.8rem; }
+.sw-case summary { cursor: pointer; color: #325d88; font-size: 0.85rem; }
+.sw-case details p { margin-top: 0.5rem; color: #555; }
+.sw-links { margin-top: auto; margin-bottom: 0 !important; font-size: 0.85rem !important; }
+.sw-links a { color: #325d88; }
+/* Contributions and skills: plain rows, no boxes */
+.sw-rows { border-top: 1px solid rgba(0,0,0,0.08); }
+.sw-row {
+  display: grid; grid-template-columns: 230px 1fr; gap: 1.5rem;
+  padding: 1rem 0; border-bottom: 1px solid rgba(0,0,0,0.08);
+}
+@media (max-width: 767.98px) { .sw-row { grid-template-columns: 1fr; gap: 0.3rem; } }
+.sw-row-name { font-weight: 600; font-size: 0.95rem; }
+.sw-row-name a { color: #325d88; text-decoration: none; }
+.sw-row-name span { display: block; font-weight: 400; font-size: 0.78rem; color: #8a8580; margin-top: 0.15rem; }
+.sw-row-text { font-size: 0.92rem; line-height: 1.6; max-width: 70ch; }
+.sw-row-text code { font-size: 0.85em; }
+.sw-skills .sw-row { padding: 0.8rem 0; }
+.sw-ex { display: block; font-size: 0.82rem; color: #8a8580; margin-top: 0.2rem; }
+.sw-ex a { color: #325d88; }
+.sw-row-text .thesis-list { margin-top: 0.4rem; }
+.sw-row-name, .sw-row-name a { font-weight: 600; color: #325d88; }

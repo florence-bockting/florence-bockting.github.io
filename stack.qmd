@@ -7,7 +7,7 @@ format:
 
 ## Tools
 
-I build maintainable Python and R software and reproducible research artifacts, from tested packages and CI workflows to published documentation. My goal is FAIR (findable, accessible, interoperable, reusable) software that others can reuse. My open-source work is on the [Software](software.qmd) page, and my background is on the [Home](index.qmd) page.
+I write Python and R software and reproducible research material: tested packages, CI workflows, and published documentation. I aim for FAIR software (findable, accessible, interoperable, reusable). This page lists the tools I use, with examples from my own projects. My open-source work is on the [Software](software.qmd) page, and my background is on the [Home](index.qmd) page.
 
 ```{=html}
 <div class="oss-section">
@@ -18,7 +18,7 @@ I build maintainable Python and R software and reproducible research artifacts, 
 
     <div class="pkg-card">
       <div class="pkg-top">
-        <span class="stack-cat">Programming Languages</span>
+        <span class="stack-cat">Programming languages</span>
       </div>
       <div class="pkg-links">
         <a class="pkg-action-link" href="https://www.python.org" target="_blank" rel="noopener">Python</a>
@@ -29,7 +29,7 @@ I build maintainable Python and R software and reproducible research artifacts, 
 
     <div class="pkg-card">
       <div class="pkg-top">
-        <span class="stack-cat">Package &amp; Environment Management</span>
+        <span class="stack-cat">Package &amp; environment management</span>
         <div class="stack-langs">
           <span class="badge badge-py">Python</span>
           <span class="badge badge-r">R</span>
@@ -57,7 +57,7 @@ I build maintainable Python and R software and reproducible research artifacts, 
 
     <div class="pkg-card">
       <div class="pkg-top">
-        <span class="stack-cat">Version Control</span>
+        <span class="stack-cat">Version control</span>
       </div>
       <div class="pkg-links">
         <a class="pkg-action-link" href="https://git-scm.com" target="_blank" rel="noopener">Git</a>
@@ -73,7 +73,7 @@ I build maintainable Python and R software and reproducible research artifacts, 
 
     <div class="pkg-card">
       <div class="pkg-top">
-        <span class="stack-cat">Testing, Linting &amp; Formatting</span>
+        <span class="stack-cat">Testing, linting &amp; formatting</span>
         <div class="stack-langs">
           <span class="badge badge-py">Python</span>
           <span class="badge badge-r">R</span>
@@ -96,7 +96,7 @@ I build maintainable Python and R software and reproducible research artifacts, 
 
     <div class="pkg-card">
       <div class="pkg-top">
-        <span class="stack-cat">Continuous Integration</span>
+        <span class="stack-cat">Continuous integration</span>
         <div class="stack-langs">
           <span class="badge badge-py">Python</span>
           <span class="badge badge-r">R</span>
@@ -161,7 +161,7 @@ I build maintainable Python and R software and reproducible research artifacts, 
 
     <div class="pkg-card">
       <div class="pkg-top">
-        <span class="stack-cat">Data Management</span>
+        <span class="stack-cat">Data management</span>
       </div>
       <div class="pkg-links">
         <a class="pkg-action-link" href="https://zenodo.org" target="_blank" rel="noopener">Zenodo</a>
@@ -182,7 +182,7 @@ I build maintainable Python and R software and reproducible research artifacts, 
 
     <div class="pkg-card">
       <div class="pkg-top">
-        <span class="stack-cat">Writing &amp; Reporting</span>
+        <span class="stack-cat">Writing &amp; reporting</span>
         <div class="stack-langs">
           <span class="badge badge-py">Python</span>
           <span class="badge badge-r">R</span>
@@ -191,13 +191,13 @@ I build maintainable Python and R software and reproducible research artifacts, 
       <div class="pkg-links">
         <a class="pkg-action-link" href="https://jupyter.org" target="_blank" rel="noopener">Jupyter</a>
         <a class="pkg-action-link" href="https://quarto.org" target="_blank" rel="noopener">Quarto</a>
-        <a class="pkg-action-link" href="https://rmarkdown.rstudio.com/index.html" target="_blank" rel="noopener">Rmd</a>
-        <a class="pkg-action-link" href="https://jupytext.readthedocs.io/en/latest/" target="_blank" rel="noopener">JupyText</a>
+        <a class="pkg-action-link" href="https://rmarkdown.rstudio.com/index.html" target="_blank" rel="noopener">R Markdown</a>
+        <a class="pkg-action-link" href="https://jupytext.readthedocs.io/en/latest/" target="_blank" rel="noopener">Jupytext</a>
         <a class="pkg-action-link" href="https://www.overleaf.com" target="_blank" rel="noopener">Overleaf</a>
       </div>
       <div class="pkg-links stack-ex-links">
         <span class="stack-ex-label">Examples:</span>
-        <a class="pkg-action-link" href="https://users.aalto.fi/~ave/casestudies/LOO_uncertainty/loo_uncertainty.html" target="_blank" rel="noopener">LOO tutorial (Rmd)</a>
+        <a class="pkg-action-link" href="https://users.aalto.fi/~ave/casestudies/LOO_uncertainty/loo_uncertainty.html" target="_blank" rel="noopener">LOO tutorial (R Markdown)</a>
         <a class="pkg-action-link" href="https://elicito.readthedocs.io/en/latest/tutorials/" target="_blank" rel="noopener">elicito tutorials</a>
         <a class="pkg-action-link" href="https://github.com/climate-resource/CMIP7-GHG-Concentration-Manuscripts" target="_blank" rel="noopener">CMIP7 manuscripts</a>
       </div>
@@ -239,7 +239,7 @@ I build maintainable Python and R software and reproducible research artifacts, 
 
     <div class="pkg-card">
       <div class="pkg-top">
-        <span class="stack-cat">Workflow Orchestration</span>
+        <span class="stack-cat">Workflow orchestration</span>
         <div class="stack-langs">
           <span class="badge badge-py">Python</span>
         </div>
@@ -255,7 +255,7 @@ I build maintainable Python and R software and reproducible research artifacts, 
 
     <div class="pkg-card">
       <div class="pkg-top">
-        <span class="stack-cat">High Performance Computing</span>
+        <span class="stack-cat">High-performance computing</span>
       </div>
       <div class="pkg-links">
         <a class="pkg-action-link" href="https://lido.itmc.tu-dortmund.de/lido3/" target="_blank" rel="noopener">LIDO3 (TU Dortmund)</a>

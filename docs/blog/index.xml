@@ -6,15 +6,15 @@
       version="2.0">
 <channel>
 <title>Florence Bockting</title>
-<link>https://florence-bockting.quarto.pub/f-bockting/blog/</link>
-<atom:link href="https://florence-bockting.quarto.pub/f-bockting/blog/index.xml" rel="self" type="application/rss+xml"/>
+<link>https://florence-bockting.github.io/blog/</link>
+<atom:link href="https://florence-bockting.github.io/blog/index.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.9.37</generator>
 <lastBuildDate>Sat, 28 Nov 2026 22:00:00 GMT</lastBuildDate>
 <item>
   <title>Experiences from a hybrid hackathon: the RSE Learning Environment Hackathon</title>
   <dc:creator>Florence Bockting</dc:creator>
-  <link>https://florence-bockting.quarto.pub/f-bockting/blog/posts/2026-11-29-rse-hackathon/</link>
+  <link>https://florence-bockting.github.io/blog/posts/2026-11-29-rse-hackathon/</link>
   <description><![CDATA[ 
 
 
@@ -26,7 +26,7 @@
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Contents
+Contents
 </div>
 </div>
 <div class="callout-body-container callout-body">
@@ -107,7 +107,7 @@
   <category>hackathon</category>
   <category>RSE</category>
   <category>open source</category>
-  <guid>https://florence-bockting.quarto.pub/f-bockting/blog/posts/2026-11-29-rse-hackathon/</guid>
+  <guid>https://florence-bockting.github.io/blog/posts/2026-11-29-rse-hackathon/</guid>
   <pubDate>Sat, 28 Nov 2026 22:00:00 GMT</pubDate>
 </item>
 </channel>

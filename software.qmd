@@ -1,180 +1,167 @@
 ---
 from: markdown+emoji
+aliases:
+  - stack.html
 format:
   html:
     page-layout: full
 ---
 
-## Open Source Software
+## Software & skills
 
-Open-source software is central to how I work, as a maintainer of Python packages in Bayesian methodology and climate data pipelines, and as a contributor to established R packages in the Stan ecosystem. For the tooling behind this work, see the [Tools](stack.qmd) page.
+Most of my software work is open source. I maintain Python packages for Bayesian methods and climate data pipelines, and I contribute to R packages in the Stan ecosystem. This page has four projects in more detail, my contributions to other projects, and the [skills and tools](#skills) I use.
 
 ```{=html}
-<div class="oss-section">
+<div class="sw-page">
 
-  <div class="oss-group-label maintainer-label">Maintainer / Author</div>
+<h3 class="sw-heading">Case studies</h3>
 
-  <div class="pkg-grid">
+<div class="sw-cases">
 
-    <div class="pkg-card">
-      <div class="pkg-top">
-        <a class="pkg-name" href="https://github.com/florence-bockting/elicito/tree/main" target="_blank" rel="noopener">elicito</a>
-        <span class="badge badge-py">Python</span>
-      </div>
-      <p class="pkg-desc">Python package for learning prior distributions of model parameters from expert knowledge.</p>
-      <div class="pkg-tags">
-        <span class="badge badge-stats">Statistics</span>
-        <span class="badge badge-bayes">Bayesian</span>
-      </div>
-      <div class="pkg-links">
-        <a class="pkg-action-link" href="https://arxiv.org/abs/2506.16830" target="_blank" rel="noopener">Paper</a>
-        <a class="pkg-action-link" href="https://pypi.org/project/elicito/" target="_blank" rel="noopener">PyPI</a>
-        <a class="pkg-action-link" href="https://elicito.readthedocs.io/" target="_blank" rel="noopener">Docs</a>
-      </div>
-    </div>
+  <article class="sw-case">
+    <p class="sw-meta">Python · 2022–2026</p>
+    <h4><a href="https://github.com/florence-bockting/elicito" target="_blank" rel="noopener">elicito and elicito-app</a></h4>
+    <p>A Python package that learns prior distributions for Bayesian models from expert knowledge. Experts answer questions about quantities they can observe, and elicito translates their answers into model parameters. elicito-app is a first interactive front end built in Godot.</p>
+    <p class="sw-role"><strong>My role:</strong> author and maintainer; I developed the underlying method in my PhD.</p>
+    <details>
+      <summary>How it is built</summary>
+      <p>Started as research code and is now a package on PyPI and conda-forge, with an adapter for PyMC, documentation on Read the Docs, CI testing, and a ready-made development environment. The Godot app talks to a Python server over WebSockets and also runs in the browser with precomputed fits.</p>
+    </details>
+    <p class="sw-links"><a href="https://florence-bockting.github.io/elicito-app/" target="_blank" rel="noopener">Live demo</a> · <a href="https://elicito.readthedocs.io/" target="_blank" rel="noopener">Docs</a> · <a href="https://pypi.org/project/elicito/" target="_blank" rel="noopener">PyPI</a> · <a href="https://link.springer.com/article/10.1007/s11222-025-10665-z" target="_blank" rel="noopener">Paper</a> · <a href="https://arxiv.org/abs/2506.16830" target="_blank" rel="noopener">Software paper</a></p>
+  </article>
 
-    <div class="pkg-card">
-      <div class="pkg-top">
-        <a class="pkg-name" href="https://github.com/climate-resource/gradient-aware-harmonisation" target="_blank" rel="noopener">gradient-aware-harmonisation</a>
-        <span class="badge badge-py">Python</span>
-      </div>
-      <p class="pkg-desc">Python package for harmonising two time series using zero- and first-order gradient information.</p>
-      <div class="pkg-tags">
-        <span class="badge badge-climate">Climate Science</span>
-        <span class="badge badge-ts">Time Series</span>
-      </div>
-    </div>
+  <article class="sw-case">
+    <p class="sw-meta">Python · Climate Resource S GmbH · ESA-funded · 2025–2026</p>
+    <h4><a href="https://github.com/climate-resource/GHG-forcing-for-CMIP" target="_blank" rel="noopener">Greenhouse-gas data pipelines</a></h4>
+    <p>A pipeline that combines ground-based and satellite observations into one greenhouse-gas concentration data product, used as forcing input for CMIP climate models.</p>
+    <p class="sw-role"><strong>My role:</strong> research scientist and research software engineer; maintainer of GHG-forcing-for-CMIP and gradient-aware-harmonisation, and contributor to CMIP7 tooling.</p>
+    <details>
+      <summary>How it is built</summary>
+      <p>Built to our partners' specifications in Python, orchestrated with Prefect, and tested with pytest in CI. gradient-aware-harmonisation joins two time series using zero- and first-order gradient information.</p>
+    </details>
+    <p class="sw-links"><a href="https://github.com/climate-resource/GHG-forcing-for-CMIP" target="_blank" rel="noopener">GHG-forcing-for-CMIP</a> · <a href="https://github.com/climate-resource/gradient-aware-harmonisation" target="_blank" rel="noopener">gradient-aware-harmonisation</a></p>
+  </article>
 
-    <div class="pkg-card">
-      <div class="pkg-top">
-        <a class="pkg-name" href="https://github.com/climate-resource/GHG-forcing-for-CMIP/tree/main" target="_blank" rel="noopener">GHG-forcing-for-CMIP</a>
-        <span class="badge badge-py">Python</span>
-      </div>
-      <p class="pkg-desc">Pipeline for constructing a composite greenhouse gas dataset from ground-based and satellite observations, suitable as forcing input for climate models in CMIP.</p>
-      <div class="pkg-tags">
-        <span class="badge badge-climate">Climate Science</span>
-        <span class="badge badge-ts">Data Pipeline</span>
-      </div>
-    </div>
+  <article class="sw-case">
+    <p class="sw-meta">Python · 2026</p>
+    <h4><a href="https://codeberg.org/florence-bockting/oss-inbox" target="_blank" rel="noopener">oss-inbox</a></h4>
+    <p>A local inbox that collects GitHub and Codeberg notifications, separates items that need action from items to follow, and reminds me when I don't act. A personal learning project, currently in its test phase.</p>
+    <p class="sw-role"><strong>My role:</strong> author; developed with Claude agents as coding partner, using agent skills I wrote for my own workflow.</p>
+    <details>
+      <summary>How it is built</summary>
+      <p>Flask back end with a JSON API and a daemon for sync and reminders; plain HTML, CSS, and JavaScript front end and a terminal interface (Textual); SQLite in WAL mode; server bound to localhost with strict security headers; pytest, ruff, and pip-audit with CI on Linux, macOS, and Windows.</p>
+    </details>
+    <p class="sw-links"><a href="https://florence-bockting.codeberg.page/oss-inbox/" target="_blank" rel="noopener">Docs</a> · <a href="https://codeberg.org/florence-bockting/oss-inbox" target="_blank" rel="noopener">Repository</a></p>
+  </article>
 
-    <div class="pkg-card">
-      <div class="pkg-top">
-        <a class="pkg-name" href="https://codeberg.org/florence-bockting/oss-inbox" target="_blank" rel="noopener">oss-inbox</a>
-        <span class="badge badge-py">Python</span>
-      </div>
-      <p class="pkg-desc">Local inbox for notifications from GitHub and Codeberg: action items, watching, reminders, and stalled work.</p>
-      <div class="pkg-tags">
-        <span class="badge badge-pipe">Developer Tools</span>
-        <span class="badge badge-pipe">Open Source</span>
-      </div>
-      <div class="pkg-links">
-        <a class="pkg-action-link" href="https://florence-bockting.codeberg.page/oss-inbox/" target="_blank" rel="noopener">Docs</a>
-      </div>
-    </div>
+  <article class="sw-case">
+    <p class="sw-meta">Quarto · 2026</p>
+    <h4><a href="https://florence-bockting.github.io/stancon-contributing/" target="_blank" rel="noopener">Contributing to Stan</a></h4>
+    <p>A guide that takes newcomers from first orientation to their first pull request in the Stan ecosystem, with no prior open-source experience needed.</p>
+    <p class="sw-role"><strong>My role:</strong> author; co-instructor of the related StanCon 2026 tutorial in Uppsala.</p>
+    <details>
+      <summary>How it is built</summary>
+      <p>Learning goals written as outcomes, a first-contribution checklist, and walkthroughs for an R and a Python package. A set of Agent Skills that LLM agents, or humans, can follow, including a pre-pull-request check script.</p>
+    </details>
+    <p class="sw-links"><a href="https://florence-bockting.github.io/stancon-contributing/" target="_blank" rel="noopener">Material</a> · <a href="https://www.stancon2026.org/tutorials/" target="_blank" rel="noopener">Tutorial</a></p>
+  </article>
 
+</div>
+
+<h3 class="sw-heading">Contributions to other projects</h3>
+
+<div class="sw-rows">
+
+  <div class="sw-row">
+    <div class="sw-row-name"><a href="https://mc-stan.org/loo/" target="_blank" rel="noopener">loo</a><span>R · cross-validation for Bayesian models</span></div>
+    <div class="sw-row-text">Introduced <code>model_compare()</code> for comparing models on several predictive measures, added warning classes and review fixes, and prepared the 2.10 release. Before a breaking change in <code>loo_compare()</code>, I sent fixes to six downstream packages. Mentor of the Google Summer of Code 2026 project on parallelising loo.</div>
   </div>
 
-  <div class="oss-group-label contributor-label">Contributor</div>
-  <p class="oss-group-note">My contributions include new features, refactoring, tests, documentation, reverse-dependency checks, and migration guides.</p>
-
-  <div class="pkg-grid">
-
-    <div class="pkg-card">
-      <div class="pkg-top">
-        <a class="pkg-name" href="https://mc-stan.org/loo/" target="_blank" rel="noopener">loo</a>
-        <span class="badge badge-r">R</span>
-      </div>
-      <p class="pkg-desc">Efficient leave-one-out cross-validation and WAIC for Bayesian models.</p>
-      <div class="pkg-tags">
-        <span class="badge badge-stats">Statistics</span>
-        <span class="badge badge-bayes">Bayesian</span>
-      </div>
-    </div>
-
-    <div class="pkg-card">
-      <div class="pkg-top">
-        <a class="pkg-name" href="https://mc-stan.org/bayesplot/" target="_blank" rel="noopener">bayesplot</a>
-        <span class="badge badge-r">R</span>
-      </div>
-      <p class="pkg-desc">Plotting functions for posterior distributions, prior/posterior checks, and MCMC diagnostics.</p>
-      <div class="pkg-tags">
-        <span class="badge badge-plotting">Plotting</span>
-        <span class="badge badge-bayes">Bayesian</span>
-      </div>
-    </div>
-
-    <div class="pkg-card">
-      <div class="pkg-top">
-        <a class="pkg-name" href="https://mc-stan.org/posterior/" target="_blank" rel="noopener">posterior</a>
-        <span class="badge badge-r">R</span>
-      </div>
-      <p class="pkg-desc">Tools for manipulating and summarising posterior and prior distributions.</p>
-      <div class="pkg-tags">
-        <span class="badge badge-stats">Statistics</span>
-        <span class="badge badge-bayes">Bayesian</span>
-      </div>
-    </div>
-
-    <div class="pkg-card">
-      <div class="pkg-top">
-        <a class="pkg-name" href="https://paul-buerkner.github.io/brms/" target="_blank" rel="noopener">brms</a>
-        <span class="badge badge-r">R</span>
-      </div>
-      <p class="pkg-desc">High-level R interface for fitting Bayesian regression models via Stan.</p>
-      <div class="pkg-tags">
-        <span class="badge badge-stats">Statistics</span>
-        <span class="badge badge-bayes">Bayesian</span>
-      </div>
-    </div>
-
-    <div class="pkg-card">
-      <div class="pkg-top">
-        <a class="pkg-name" href="https://github.com/stan-dev/math" target="_blank" rel="noopener">math</a>
-        <span class="badge badge-stats">C++</span>
-      </div>
-      <p class="pkg-desc">Matrix and linear algebra operations, probability distributions, and autodiff support used by Stan models.</p>
-      <div class="pkg-tags">
-        <span class="badge badge-stats">Statistics</span>
-        <span class="badge badge-bayes">Bayesian</span>
-      </div>
-    </div>
-
-    <div class="pkg-card">
-      <div class="pkg-top">
-        <a class="pkg-name" href="https://github.com/climate-resource/CMIP7-GHG-Concentration-Manuscripts" target="_blank" rel="noopener">CMIP7-GHG-Concentration-Manuscripts</a>
-        <span class="badge badge-py">Python</span>
-      </div>
-      <p class="pkg-desc">Reproducible manuscript workflow: Jupytext notebooks compiled to publication-ready LaTeX PDFs.</p>
-      <div class="pkg-tags">
-        <span class="badge badge-climate">Climate Science</span>
-        <span class="badge badge-ts">Tooling</span>
-      </div>
-    </div>
-
-    <div class="pkg-card">
-      <div class="pkg-top">
-        <a class="pkg-name" href="https://github.com/PCMDI/input4MIPs_CVs" target="_blank" rel="noopener">input4MIPs_CVs</a>
-        <span class="badge badge-data">Data</span>
-      </div>
-      <p class="pkg-desc">Controlled vocabularies for the input4MIPs project, defining the allowed metadata terms across datasets.</p>
-      <div class="pkg-tags">
-        <span class="badge badge-climate">Climate Science</span>
-        <span class="badge badge-ts">Tooling</span>
-      </div>
-    </div>
-
-    <div class="pkg-card">
-      <div class="pkg-top">
-        <a class="pkg-name" href="https://github.com/climate-resource/cmip7-scenariomip-ghg-concentrations" target="_blank" rel="noopener">CMIP7 ScenarioMIP GHG Concentrations</a>
-        <span class="badge badge-py">Python</span>
-      </div>
-      <p class="pkg-desc">Generation of greenhouse gas concentration inputs (forcings) for CMIP7's ScenarioMIP.</p>
-      <div class="pkg-tags">
-        <span class="badge badge-climate">Climate Science</span>
-        <span class="badge badge-ts">Data Pipeline</span>
-      </div>
-    </div>
-
+  <div class="sw-row">
+    <div class="sw-row-name"><a href="https://paul-buerkner.github.io/brms/" target="_blank" rel="noopener">brms</a><span>R · Bayesian regression models via Stan</span></div>
+    <div class="sw-row-text">Collaborator. Extended <code>posterior_predict()</code> beyond random draws, with a new <code>output</code> argument for probabilities, PIT values, densities, and quantiles across model families, with tests and vignettes (building on a proof of concept by Aki Vehtari). Also k-fold diagnostics, a fix to <code>kfold_predict()</code>, and a Bayesian R² fix released in brms 2.24.0.</div>
   </div>
+
+  <div class="sw-row">
+    <div class="sw-row-name"><a href="https://mc-stan.org/bayesplot/" target="_blank" rel="noopener">bayesplot</a><span>R · plots for Bayesian models</span></div>
+    <div class="sw-row-text">Completed the calibration plots for binary data (<code>ppc_calibration()</code> and related functions, started by Teemu Säilynoja): refactoring, interval fixes, tests, a vignette, and documentation. Also a vignette for <code>ppc_pit_ecdf()</code> and dependence-aware tests for <code>ppc_ecdf</code>.</div>
+  </div>
+
+  <div class="sw-row">
+    <div class="sw-row-name"><a href="https://mc-stan.org/posterior/" target="_blank" rel="noopener">posterior</a><span>R · working with posterior draws</span></div>
+    <div class="sw-row-text">Collaborator. Warning classes shared with loo, a <code>truncate</code> argument for <code>uniformity_test()</code>, and a fix to <code>ps_tail_length</code>.</div>
+  </div>
+
+  <div class="sw-row">
+    <div class="sw-row-name"><a href="https://github.com/stan-dev/math" target="_blank" rel="noopener">Stan Math</a><span>C++ · math library behind Stan</span></div>
+    <div class="sw-row-text">Implemented <code>laplace_latent_solve()</code> and map-like helpers across three layers: the C++ math library, the stanc3 compiler, and the documentation.</div>
+  </div>
+
+  <div class="sw-row">
+    <div class="sw-row-name">CMIP7 tooling<span>Python · climate model inputs</span></div>
+    <div class="sw-row-text">Contributed to <a href="https://github.com/climate-resource/cmip7-scenariomip-ghg-concentrations" target="_blank" rel="noopener">greenhouse-gas concentration inputs for CMIP7 ScenarioMIP</a>, the <a href="https://github.com/PCMDI/input4MIPs_CVs" target="_blank" rel="noopener">input4MIPs controlled vocabularies</a>, and a <a href="https://github.com/climate-resource/CMIP7-GHG-Concentration-Manuscripts" target="_blank" rel="noopener">reproducible manuscript workflow</a> (Jupytext notebooks compiled to LaTeX).</div>
+  </div>
+
+</div>
+
+<h3 class="sw-heading" id="skills">Skills &amp; tools</h3>
+
+<div class="sw-rows sw-skills">
+
+  <div class="sw-row">
+    <div class="sw-row-name">Bayesian modelling</div>
+    <div class="sw-row-text">Stan, brms, loo, posterior, bayesplot, PyMC
+      <span class="sw-ex">Examples: <a href="https://elicito.readthedocs.io/" target="_blank" rel="noopener">elicito</a>, <a href="https://github.com/stan-dev/bayesplot/blob/master/vignettes/articles-online-only/ppc-calibration.Rmd" target="_blank" rel="noopener">PPC calibration vignette</a>, <a href="https://users.aalto.fi/~ave/casestudies/LOO_uncertainty/loo_uncertainty.html" target="_blank" rel="noopener">LOO uncertainty case study</a></span></div>
+  </div>
+
+  <div class="sw-row">
+    <div class="sw-row-name">Languages &amp; version control</div>
+    <div class="sw-row-text">Python, R, Stan, C++; Git on <a href="https://github.com/florence-bockting" target="_blank" rel="noopener">GitHub</a>, <a href="https://gitlab.com/florence-bockting" target="_blank" rel="noopener">GitLab</a>, and <a href="https://codeberg.org/florence-bockting" target="_blank" rel="noopener">Codeberg</a></div>
+  </div>
+
+  <div class="sw-row">
+    <div class="sw-row-name">Testing &amp; CI</div>
+    <div class="sw-row-text">pytest, testthat, ruff, mypy, lintr, GitHub Actions
+      <span class="sw-ex">Examples: <a href="https://github.com/florence-bockting/elicito/tree/main/tests" target="_blank" rel="noopener">elicito tests</a>, <a href="https://github.com/florence-bockting/elicito/tree/main/.github/workflows" target="_blank" rel="noopener">elicito workflows</a>, <a href="https://github.com/climate-resource/GHG-forcing-for-CMIP/tree/main/tests" target="_blank" rel="noopener">GHG-forcing tests</a></span></div>
+  </div>
+
+  <div class="sw-row">
+    <div class="sw-row-name">Packaging &amp; releases</div>
+    <div class="sw-row-text">uv, pixi, poetry, renv; PyPI, conda-forge, CRAN
+      <span class="sw-ex">Examples: <a href="https://pypi.org/project/elicito/" target="_blank" rel="noopener">elicito on PyPI</a>, <a href="https://github.com/conda-forge/elicito-feedstock" target="_blank" rel="noopener">elicito on conda-forge</a>, <a href="https://pypi.org/project/gradient-aware-harmonisation/" target="_blank" rel="noopener">gradient-aware-harmonisation</a></span></div>
+  </div>
+
+  <div class="sw-row">
+    <div class="sw-row-name">Data pipelines &amp; HPC</div>
+    <div class="sw-row-text">Prefect, targets, Snakemake, Slurm; LIDO3 and NERSC clusters
+      <span class="sw-ex">Examples: <a href="https://github.com/climate-resource/GHG-forcing-for-CMIP" target="_blank" rel="noopener">GHG-forcing pipeline</a>, <a href="https://carpentries-incubator.github.io/hpc-workflows/" target="_blank" rel="noopener">Snakemake lesson</a></span></div>
+  </div>
+
+  <div class="sw-row">
+    <div class="sw-row-name">Documentation &amp; reporting</div>
+    <div class="sw-row-text">Sphinx, Read the Docs, roxygen2, MkDocs, Quarto, Jupyter, Jupytext, R Markdown
+      <span class="sw-ex">Examples: <a href="https://elicito.readthedocs.io/en/latest/tutorials/" target="_blank" rel="noopener">elicito tutorials</a>, <a href="https://github.com/climate-resource/CMIP7-GHG-Concentration-Manuscripts" target="_blank" rel="noopener">CMIP7 manuscripts</a>, <a href="https://florence-bockting.github.io/stancon-contributing/" target="_blank" rel="noopener">Contributing to Stan</a></span></div>
+  </div>
+
+  <div class="sw-row">
+    <div class="sw-row-name">Apps &amp; front ends</div>
+    <div class="sw-row-text">Shiny, Godot, Flask, Textual
+      <span class="sw-ex">Examples: <a href="https://florence-bockting.github.io/elicito-app/" target="_blank" rel="noopener">elicito-app demo</a>, <a href="https://mixed-effects-models.shinyapps.io/shiny_app/" target="_blank" rel="noopener">mixed-effects models app</a>, <a href="https://codeberg.org/florence-bockting/oss-inbox" target="_blank" rel="noopener">oss-inbox</a></span></div>
+  </div>
+
+  <div class="sw-row">
+    <div class="sw-row-name">Agentic development</div>
+    <div class="sw-row-text">Claude, Agent Skills
+      <span class="sw-ex">Examples: <a href="https://florence-bockting.codeberg.page/oss-inbox/" target="_blank" rel="noopener">oss-inbox</a>, <a href="https://florence-bockting.github.io/stancon-contributing/" target="_blank" rel="noopener">Stan contributor skills</a>, <a href="https://youtu.be/Q2XyLKvJGLs?si=aULDVrisKhQZucKW" target="_blank" rel="noopener">HiRSE video</a></span></div>
+  </div>
+
+  <div class="sw-row">
+    <div class="sw-row-name">Open science</div>
+    <div class="sw-row-text">Zenodo, OSF
+      <span class="sw-ex">Examples: <a href="https://osf.io/user/mbpx7" target="_blank" rel="noopener">OSF profile</a>, <a href="https://zenodo.org/records/15671710" target="_blank" rel="noopener">Zenodo record</a></span></div>
+  </div>
+
+</div>
+
 </div>
 ```

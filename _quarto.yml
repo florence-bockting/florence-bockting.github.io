@@ -4,11 +4,12 @@ project:
   render:
     - "*.qmd"
     - "!cv.qmd"
+    - "!stack.qmd"
   
 website:
   
   title: "Florence Bockting"
-  site-url: https://florence-bockting.quarto.pub/f-bockting/
+  site-url: https://florence-bockting.github.io/
   open-graph: true
   twitter-card: true
   navbar:
@@ -18,20 +19,18 @@ website:
     left:
       - text: "Home"
         file: index.qmd
-      - text: "Software"
+      - text: "Software & skills"
         file: software.qmd
-      - text: "Tools"
-        file: stack.qmd
-      - text: "Community"
-        file: engagement.qmd
       - text: "Research"
         file: research.qmd
+      - text: "Teaching & community"
+        file: engagement.qmd
       - text: "Blog"
         file: blog/index.qmd
 
     tools:
       - icon: envelope-fill
-        href: mailto:florence.bockting@tu-dortmund.de
+        href: mailto:florence.bockting@gmail.com
       - icon: github
         href: https://github.com/florence-bockting
       - icon: bluesky
@@ -43,7 +42,7 @@ website:
     left: "© 2026 Florence Bockting" 
     right: 
       - icon: envelope-fill
-        href: mailto:florence.bockting@tu-dortmund.de
+        href: mailto:florence.bockting@gmail.com
       - icon: github
         href: https://github.com/florence-bockting
       - icon: bluesky

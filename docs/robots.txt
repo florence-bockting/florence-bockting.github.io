@@ -1,1 +1,1 @@
-Sitemap: https://florence-bockting.quarto.pub/f-bockting/sitemap.xml
+Sitemap: https://florence-bockting.github.io/sitemap.xml

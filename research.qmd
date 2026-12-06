@@ -2,28 +2,32 @@
 from: markdown+emoji
 ---
 ## Research
-My research spans Bayesian methodology, research software engineering, and applied data science across scientific domains. During my doctoral work I developed a simulation-based method for
+My research combines Bayesian methodology, research software engineering, and applied data science. During my doctoral work I developed a simulation-based method for
 *expert prior elicitation*, translating domain knowledge into prior distributions for Bayesian
 models, and built [elicito](https://pypi.org/project/elicito/), an open-source Python package
 published on PyPI and conda-forge, with documentation, CI testing, and a development environment on GitHub.
 
-Beyond pure method development, I have worked in different domains. In climate science I
-developed data pipelines to assimilate ground-based and satellite observations of greenhouse
+I have also worked as an applied scientist in other fields. In climate science I
+developed data pipelines that combine ground-based and satellite observations of greenhouse
 gas concentrations into data products for Earth system modelling groups. In
 social psychology I contributed to the full research cycle (experimental design, data
 collection, statistical analysis, and reproducible implementation) and developed mathematical and computational models to formalise verbal theories of truth judgements. 
 
-::: {.panel-tabset}
-## Publications
+
+## Publications and talks
+
 
 ### Doctoral thesis
 
-**Bockting, F.** (2026). *Simulation-based expert prior elicitation: Method and software development.* Doctoral Thesis. TU Dortmund University.<br>
+**Bockting, F.** (2026). *Simulation-based expert prior elicitation: Method and software development.* Doctoral thesis. TU Dortmund University.<br>
 <a class="badge badge-pdf" href="https://eldorado.tu-dortmund.de/bitstreams/0beb9162-3f82-42eb-8383-895f30a0b5c3/download" target="_blank" rel="noopener">PDF</a>
 
 ---
 
 ### Articles
+{{< bi file-earmark-text >}} Vehtari, A. & **Bockting, F.** (2026). When can we trust Bayesian cross-validation computation? Diagnostics and new methods. *arXiv preprint*.<br>
+<a class="badge badge-arxiv" href="https://arxiv.org/abs/2611.41286" target="_blank" rel="noopener">ArXiv</a>
+
 {{< bi file-earmark-text >}} **Bockting, F.** & Bürkner, P. C. (2025). **elicito**: A Python package for expert prior elicitation. *arXiv preprint*.<br>
 <a class="badge badge-arxiv" href="https://arxiv.org/abs/2506.16830" target="_blank" rel="noopener">ArXiv</a>
 
@@ -54,9 +58,16 @@ collection, statistical analysis, and reproducible implementation) and developed
 
 ---
 
-### Talks & Presentations
+### Case studies
 
-{{< bi chat-text >}} **Bockting, F.** (2025). Contributed talk: Predictive prior elicitation: state of the art and current challenges. [Workshop on Bayesian Modelling](https://www.cec.lu.se/calendar/workshop-bayesian-modelling), Lund University.
+{{< bi file-earmark-code >}} Vehtari, A. & **Bockting, F.** (2025). Uncertainty in Bayesian LOO-CV model comparison. Case study.<br>
+<a class="badge badge-link" href="https://users.aalto.fi/~ave/casestudies/LOO_uncertainty/loo_uncertainty.html" target="_blank" rel="noopener">Case study</a>
+
+---
+
+### Talks and presentations
+
+{{< bi chat-text >}} **Bockting, F.** (2025). Invited talk: Predictive prior elicitation: state of the art and current challenges. [Workshop on Bayesian Modelling](https://www.cec.lu.se/calendar/workshop-bayesian-modelling), Lund University.
 <br>
 <a class="badge badge-slides" href="files/2025_lund_workshop.pdf" target="_blank" rel="noopener">Slides</a>
 
@@ -82,39 +93,3 @@ collection, statistical analysis, and reproducible implementation) and developed
 
 {{< bi book >}} Stephan, A., Walter, S., Anton, T., ..., **Bockting, F.**, ..., & Schütze, P. (2021). Nachwort. In Turing, A. M. *Computing Machinery and Intelligence. Können Maschinen Denken?* (pp. 131–201). Reclam.<br>
 <a class="badge badge-publisher" href="https://www.reclam.de/detail/978-3-15-961827-2/Turing__Alan_M_/Computing_Machinery_and_Intelligence___Koennen_Maschinen_denken___EPUB_" target="_blank" rel="noopener">Publisher</a>
-
----
-
-## Teaching
-
-### Courses
-
-**Introduction to Python** · 2023/24, 2024/25 · TU Dortmund University
-
-An undergraduate and graduate course covering Python fundamentals alongside reproducible software practices: packaging, data wrangling, visualisation, version control, and collaborative development with Git and GitHub.<br>
-<a class="badge badge-link" href="https://github.com/florence-bockting/python-class-24/" target="_blank" rel="noopener">2024/25 repository</a>
-
-**Seminar on multilevel models** · 2023/24 · TU Dortmund University
-
-A graduate seminar covering linear and generalised linear multilevel models from both frequentist and Bayesian perspectives, with implementation in R using `lme4` and `brms`.
-
----
-
-### Thesis supervision
-
-**2024/25** · TU Dortmund University
-
-- Analysis of different initialization approaches for hyperparameter optimization with mini-batch stochastic gradient descent: a simulation study *(Bachelor)*
-- Sensitivity analysis and performance evaluation of varying upper thresholds for discrete likelihoods using the Softmax-Gumbel Trick *(Master)*
-
-**2021/22** · Marburg University
-
-- The influence of response scales on the knowledge gain of underlying cognitive mechanisms: the role of uncertainty and truth perception in the Truth Effect *(Bachelor)*
-- Empirical test of core assumptions of the Referential Theory: influence of repetition on perceived coherence *(Bachelor)*
-- Identification and testing of relevant psychological factors on truth judgments and the truth effect according to the Referential Theory *(Bachelor)*
-
-**2020/21** · Marburg University
-
-- Truth Effect — the role of the response scale in truth effect designs with short delay *(Bachelor)*
-
-:::
