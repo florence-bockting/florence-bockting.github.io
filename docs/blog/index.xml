@@ -26,7 +26,7 @@
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Contents
+<span class="screen-reader-only">Note</span>Contents
 </div>
 </div>
 <div class="callout-body-container callout-body">
