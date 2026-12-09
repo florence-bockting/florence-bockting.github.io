@@ -108,6 +108,7 @@ pagetitle: "Florence Bockting"
 ## Now
 
 - Postdoc and research software engineer at Aalto University in Espoo, Finland.
+- 2027 Fellow of the [Institute for Research Software](https://www.software.ac.uk). My Fellowship project adds reproducible, citable reports to the International RSE Survey: [project website](https://florence-bockting.github.io/resurvey/).
 - Latest blog post: [Experiences from a hybrid hackathon](blog/posts/2026-11-29-rse-hackathon/index.qmd).
 - Open to roles in research software engineering, data science, and applied statistics in Europe, and to consulting projects on Bayesian modelling and expert elicitation.
 
